@@ -7,8 +7,8 @@
   "docsUrl": "https://docs.bmad-method.org",
   "installMode": "npx",
   "npxPackage": "bmad-method",
-  "npxArgs": ["install", "--modules", "bmm", "--yes"],
-  "npxRemoveArgs": ["uninstall", "--yes"],
+  "npxArgs": ["install", "--directory", "{workspace}", "--modules", "bmm", "--tools", "{tools}", "--yes"],
+  "npxRemoveArgs": ["uninstall", "--directory", "{workspace}", "--yes"],
   "scriptTimeout": 120,
   "capabilities": ["commands", "skills", "rules", "knowledge"],
   "agentSupport": ["claude-code", "opencode"]
