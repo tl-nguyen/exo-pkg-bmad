@@ -1,0 +1,15 @@
+{
+  "name": "bmad",
+  "version": "6.0.3",
+  "description": "BMAD Method - Breakthrough Agile AI-driven Development. AI-driven agile framework with 34+ workflows, 12+ specialized agents, and complete project lifecycle management.",
+  "author": "Brian (BMad) Madison",
+  "sourceUrl": "https://github.com/bmad-code-org/BMAD-METHOD",
+  "docsUrl": "https://docs.bmad-method.org",
+  "installMode": "script",
+  "installScript": "scripts/exo-install.sh",
+  "updateScript": "scripts/exo-update.sh",
+  "removeScript": "scripts/exo-remove.sh",
+  "scriptTimeout": 120,
+  "capabilities": ["commands", "skills", "rules", "knowledge"],
+  "agentSupport": ["claude-code", "opencode"]
+}
