@@ -11,5 +11,8 @@
   "npxRemoveArgs": ["uninstall", "--directory", "{workspace}", "--yes"],
   "scriptTimeout": 120,
   "capabilities": ["commands", "skills", "rules", "knowledge"],
-  "agentSupport": ["claude-code", "opencode"]
+  "agentSupport": ["claude-code", "opencode"],
+  "agentMapping": {
+    "claude": "claude-code"
+  }
 }
